@@ -1,5 +1,5 @@
 {
-  "name": "template",
+  "name": "@w3ui/example-react-template",
   "version": "0.0.0",
   "private": true,
   "dependencies": {
