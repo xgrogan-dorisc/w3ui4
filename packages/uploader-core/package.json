@@ -1,7 +1,7 @@
 {
   "name": "@w3ui/uploader-core",
   "version": "0.0.0",
-  "description": "React adapter for w3ui uploader.",
+  "description": "w3ui uploader core.",
   "module": "build/esm/index.js",
   "main": "build/cjs/index.js",
   "browser": "build/umd/index.production.js",
